@@ -1,0 +1,11 @@
+{
+  "name": "landing_page",
+  "version": "1.0.0",
+  "description": "## 🚀 Overview This project is a **responsive landing page** designed to promote the **iPhone 16 Pro Max**.   The page follows Apple's clean, elegant, and high-end style, targeting **young and affluent users**.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC"
+}
